@@ -77,7 +77,7 @@ variable "kms_key_id" {
 }
 
 variable "is_organization_trail" {
-  description = "(Optional) Whether the trail is an AWS Organizations trail. Organization trails log events for the master account and all member accounts. Can only be created in the organization master account."
+  description = "(Optional) Whether the trail is an AWS Organizations trail. Organization trails log events for the management account and all member accounts. Can only be created in the organization management account or a delegated administrator account."
   type        = bool
   default     = false
   nullable    = false

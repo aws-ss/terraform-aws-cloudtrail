@@ -4,9 +4,9 @@ A Terraform module that creates AWS CloudTrail.
 
 ## Available Features
 
-- Advanced Event Selector
-- Event Selector
-- Organization Delegated Admin Account
+- **Trail**: Multi-region
+- **Event Selectors**: Basic, Advanced
+- **Organizations**: Organization trail, Delegated admin
 
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
@@ -45,7 +45,7 @@ No modules.
 | <a name="input_include_global_service_events"></a> [include\_global\_service\_events](#input\_include\_global\_service\_events) | (Optional) Whether the trail is publishing events from global services such as IAM to the log files. Defaults to true. | `bool` | `true` | no |
 | <a name="input_insight_selector"></a> [insight\_selector](#input\_insight\_selector) | (Optional) List of insight types to log on the trail. Valid values are: ApiCallRateInsight and ApiErrorRateInsight. | `list(string)` | `[]` | no |
 | <a name="input_is_multi_region_trail"></a> [is\_multi\_region\_trail](#input\_is\_multi\_region\_trail) | (Optional) Whether the trail is created in the current region or in all regions. Defaults to false. | `bool` | `false` | no |
-| <a name="input_is_organization_trail"></a> [is\_organization\_trail](#input\_is\_organization\_trail) | (Optional) Whether the trail is an AWS Organizations trail. Organization trails log events for the master account and all member accounts. Can only be created in the organization master account. | `bool` | `false` | no |
+| <a name="input_is_organization_trail"></a> [is\_organization\_trail](#input\_is\_organization\_trail) | (Optional) Whether the trail is an AWS Organizations trail. Organization trails log events for the management account and all member accounts. Can only be created in the organization management account or a delegated administrator account. | `bool` | `false` | no |
 | <a name="input_kms_key_id"></a> [kms\_key\_id](#input\_kms\_key\_id) | (Optional) KMS key ARN to use to encrypt the logs delivered by CloudTrail. | `string` | `null` | no |
 | <a name="input_name"></a> [name](#input\_name) | (Required) Name of the trail. | `string` | n/a | yes |
 | <a name="input_region"></a> [region](#input\_region) | (Optional) Region where this resource will be managed. Defaults to the Region set in the provider configuration. | `string` | `null` | no |
