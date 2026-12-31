@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [3.1.0](https://github.com/aws-ss/terraform-aws-cloudtrail/compare/v3.0.0...v3.1.0) (2026-12-31)
+
+
+### Features
+
+* Add `recursive_logging` support ([73a2fe6](https://github.com/aws-ss/terraform-aws-cloudtrail/commit/73a2fe637e10adcd3f5c8bde677eee403458b9bf))
+
 ## [3.0.0](https://github.com/aws-ss/terraform-aws-cloudtrail/compare/v2.1.0...v3.0.0) (2026-10-10)
 
 
