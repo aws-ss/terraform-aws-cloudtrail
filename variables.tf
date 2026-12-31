@@ -89,6 +89,12 @@ variable "s3_key_prefix" {
   default     = null
 }
 
+variable "recursive_logging" {
+  description = "(Optional) Whether CloudTrail logs events it generates when delivering log files to the trail's destinations, such as Amazon S3 and CloudWatch Logs. Set to false to suppress these events. Defaults to true."
+  type        = bool
+  default     = true
+}
+
 variable "insight_selector" {
   description = "(Optional) List of insight types to log on the trail. Valid values are: ApiCallRateInsight and ApiErrorRateInsight."
   type        = list(string)

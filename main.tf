@@ -12,6 +12,7 @@ resource "aws_cloudtrail" "this" {
   kms_key_id                    = var.kms_key_id
   is_organization_trail         = var.is_organization_trail
   s3_key_prefix                 = var.s3_key_prefix
+  recursive_logging             = var.recursive_logging
   tags                          = var.tags
 
   dynamic "insight_selector" {

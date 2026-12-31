@@ -7,10 +7,11 @@ provider "aws" {
 module "cloudtrail" {
   source = "../..//"
 
-  name             = "amzn-demo-trails"
-  s3_bucket_name   = "amzn-s3-demo-bucket"
-  enable_logging   = true
-  insight_selector = ["ApiCallRateInsight", "ApiErrorRateInsight"]
+  name              = "amzn-demo-trails"
+  s3_bucket_name    = "amzn-s3-demo-bucket"
+  enable_logging    = true
+  recursive_logging = false
+  insight_selector  = ["ApiCallRateInsight", "ApiErrorRateInsight"]
   advanced_event_selector = [
     {
       name = "Advanced Event Selector"
